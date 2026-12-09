@@ -3,7 +3,7 @@
 
 <div align="center">
 
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:1F6FEB&height=220&section=header&text=Sérgio%20de%20Almeida%20Neto&fontSize=36&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Software%20Developer&descAlignY=58&descSize=18" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:1F6FEB&height=220&section=header&text=Sergio%20de%20Almeida%20Neto&fontSize=36&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Software%20Developer&descAlignY=58&descSize=18" />
 
   <a href="https://git.io/typing-svg">
     <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=18&duration=3500&pause=1000&color=58A6FF&center=true&vCenter=true&width=500&lines=Building+reliable+software.;Solving+real-world+problems.;Always+learning.+Always+building." alt="Typing SVG" />
@@ -141,9 +141,9 @@ I'm interested in contributing through bug reports, technical discussions, pull 
 
 <div align="center">
 
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=Srjuh&show_icons=true&hide_border=true&bg_color=0D1117&title_color=58A6FF&icon_color=58A6FF&text_color=C9D1D9&rank_icon=github" alt="GitHub statistics"/>
+  <img width="49%" src="https://github-stats-extended.vercel.app/api?username=Srjuh&show_icons=true&theme=github_dark&hide_border=true" alt="GitHub statistics"/>
 
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Srjuh&layout=compact&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9&langs_count=8" alt="Most used languages"/>
+  <img width="49%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Srjuh&layout=compact&theme=github_dark&hide_border=true" alt="Most used languages"/>
 
   <br/><br/>
 
@@ -157,7 +157,7 @@ I'm interested in contributing through bug reports, technical discussions, pull 
 
 <div align="center">
 
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Srjuh&bg_color=0D1117&color=58A6FF&line=1F6FEB&point=FFFFFF&area=true&hide_border=true" alt="Contribution activity graph"/>
+  <img width="100%" src="https://ghchart.rshah.org/1F6FEB/Srjuh" alt="Contribution activity"/>
 
 </div>
 
